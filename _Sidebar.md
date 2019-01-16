@@ -3,7 +3,7 @@
    * [Guidelines](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
 
 **Setting up a rails app**
-   * [Model](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
+   * [follow the readme](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
 
 **Project setup**
-   * [Devise](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
+   * [create the specs](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
