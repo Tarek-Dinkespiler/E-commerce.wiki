@@ -1,6 +1,6 @@
 **Wiki**
    * [Home](https://github.com/Tarek-Dinkespiler/mvc_exercise/wiki) 
-   * [Guidelines](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki 
+   * [Guidelines](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
 
 **MVC exercise**
    * [Model](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
