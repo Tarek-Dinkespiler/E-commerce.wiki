@@ -15,7 +15,7 @@ Nous appellerons "espace administration" la partie de l'application qui n'est ac
 
 ### Besoins
 
-1. Le rôle **Admin**  
+1. Le rôle Admin  
 
 L'enjeu principal de cette spec va être de faire en sorte que seuls les admins puissent accéder aux pages d'administration.  
 
@@ -25,7 +25,7 @@ Aussi, les pages d'administration devront être visuellement différentes du res
 
 ### Solutions
  
-1. Le rôle **Admin**
+1. Le rôle Admin
 
 * Création du model Admin par l'intermédiaire de la gem Devise.
 * Création du namespace "administration".
