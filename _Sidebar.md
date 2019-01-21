@@ -3,7 +3,11 @@
    * [Guidelines](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
 
 **Setting up a rails app**
-   * [follow the readme](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
+   * [Configuration](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Configuration)
 
-**Project setup**
-   * [create the specs](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki)
+**Workflow and Deployment pipeline**
+   * [Workflow](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Workflow)
+   * [Pipeline](https://github.com/Tarek-Dinkespiler/E-Commerce/Pipeline)
+
+**Specs**
+   * [Specs](https://github.com/Tarek-Dinkespiler/E-Commerce/Specs)
