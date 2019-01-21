@@ -12,4 +12,4 @@
 **Specs**
    * [Terminology](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Terminlogy)
    * [Specs](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Specs)
-   * [Spec Example](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Spec Example)
+   * [Spec Example](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Spec-Example)
