@@ -15,7 +15,7 @@ In your teams, there are no team leaders. You all have to act in full responsibi
 **Code reviews**
 - Once the developer is done with his issue, he should push his branch on GitHub and assign another developer on the code review.
 - The code review consists in a thorough reading of the code. It is very important to read everything, no details should be neglected. If the reviewer judges that some changes are required, he explicitly writes what needs to be done and assigns the task to the developer.
-- The developer then makes the corrections and pushes his code on GitHub again where the reviewer reads the code once mode. 
+- The developer then makes the corrections and pushes his code on GitHub again where the reviewer reads the code once more. 
 - This goes on until the reviewer approves the code and authorizes the branch to be merged.
 
 
