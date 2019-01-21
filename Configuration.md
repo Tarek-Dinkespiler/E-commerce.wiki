@@ -4,9 +4,6 @@ Even though the team project starts this week, you all ought to take the first d
 
 **At the end of the day, choose the repository that you will be using for your team projects.**
 
-
-## App initialization
-
 * Init command : rails new ECommerce --database=postgresql --skip-test --skip-bundle  
 
 * Init Gemfile :  
