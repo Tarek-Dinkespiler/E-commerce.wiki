@@ -10,6 +10,6 @@
    * [Pipeline](https://github.com/Tarek-Dinkespiler/E-commerce/wiki/Pipeline)
 
 **Specs**
-   * [Terminology](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Terminlogy)
+   * [Terminology](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Terminology)
    * [Specs](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Specs)
    * [Spec Example](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Spec-Example)
