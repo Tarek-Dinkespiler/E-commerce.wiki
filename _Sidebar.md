@@ -7,7 +7,7 @@
 
 **Workflow and Deployment pipeline**
    * [Workflow](https://github.com/Tarek-Dinkespiler/E-Commerce/wiki/Workflow)
-   * [Pipeline](https://github.com/Tarek-Dinkespiler/E-Commerce/Pipeline)
+   * [Pipeline](https://github.com/Tarek-Dinkespiler/E-commerce/wiki/Pipeline)
 
 **Specs**
    * [Specs](https://github.com/Tarek-Dinkespiler/E-Commerce/Specs)
